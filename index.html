@@ -16,8 +16,8 @@
         // Storage or matchMedia blocked: src/theme.ts still sets the mode a moment later.
       }
     </script>
-    <script type="module" crossorigin src="/grade-goal/assets/index-DnGBHldp.js"></script>
-    <link rel="stylesheet" crossorigin href="/grade-goal/assets/index-CzoOUZOp.css">
+    <script type="module" crossorigin src="/grade-goal/assets/index-cm34uCZo.js"></script>
+    <link rel="stylesheet" crossorigin href="/grade-goal/assets/index-6fEVxYwV.css">
   </head>
   <body>
     <header class="app-header">
@@ -32,7 +32,6 @@
         <nav class="tabs" aria-label="Pages">
           <a href="#grades" data-page="grades">Grades</a>
           <a href="#upcoming" data-page="upcoming">Upcoming</a>
-          <a href="#whatif" data-page="whatif">What if</a>
           <a href="#history" data-page="history">Semesters</a>
         </nav>
         <button id="theme-switch" type="button" class="theme-switch" aria-label="Switch to dark mode"></button>
@@ -345,39 +344,6 @@
         <h2 id="awaiting-heading">Waiting for a score</h2>
         <p class="hint">These tests have passed. Enter your score when you get it back.</p>
         <ol id="awaiting-list" class="test-list"></ol>
-      </section>
-    </main>
-
-    <main id="whatif-page" class="page" hidden>
-      <section class="card" aria-labelledby="whatif-heading">
-        <div class="whatif-head">
-          <div>
-            <h2 id="whatif-heading">What if</h2>
-            <p class="hint">
-              Type pretend scores for tests and homework that aren't graded yet, in two scenarios, and compare them.
-              Your saved grades never change, and pretend scores clear when you reload. Blank counts as not graded yet.
-            </p>
-          </div>
-          <button id="whatif-clear" type="button" class="secondary-button">Clear pretend scores</button>
-        </div>
-        <div id="whatif-summary" class="whatif-summary" role="status" aria-live="polite"></div>
-      </section>
-
-      <section class="card" aria-label="Pretend scores">
-        <table id="whatif-table" class="whatif-table">
-          <thead>
-            <tr>
-              <th scope="col">Not graded yet</th>
-              <th scope="col">Scenario A</th>
-              <th scope="col">Scenario B</th>
-            </tr>
-          </thead>
-          <tbody id="whatif-rows"></tbody>
-        </table>
-        <div id="whatif-empty" class="empty-state" hidden>
-          <p><strong>Nothing left to grade.</strong></p>
-          <p>On the <a href="#grades">Grades page</a>, add the tests and homework still to come, with their weights.</p>
-        </div>
       </section>
     </main>
 
