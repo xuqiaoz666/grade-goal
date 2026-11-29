@@ -16,8 +16,8 @@
         // Storage or matchMedia blocked: src/theme.ts still sets the mode a moment later.
       }
     </script>
-    <script type="module" crossorigin src="/grade-goal/assets/index-B7xvJGtW.js"></script>
-    <link rel="stylesheet" crossorigin href="/grade-goal/assets/index-ChNCcXPe.css">
+    <script type="module" crossorigin src="/grade-goal/assets/index-u_3ha2BX.js"></script>
+    <link rel="stylesheet" crossorigin href="/grade-goal/assets/index-ojIb1lNw.css">
   </head>
   <body>
     <header class="app-header">
@@ -237,7 +237,12 @@
             </thead>
             <tbody id="category-rows"></tbody>
           </table>
-          <button id="add-category" type="button" class="add-button">+ Add category</button>
+          <!-- "+ Extra credit" sits beside "+ Add category" because first-time users added extra credit as a
+               category over 100% instead of finding the bonus under More course settings (2026-11-28). -->
+          <div class="breakdown-actions">
+            <button id="add-category" type="button" class="add-button">+ Add category</button>
+            <button id="add-extra-credit" type="button" class="add-button" title="Extra credit on the whole course, like +2% for surveys">+ Extra credit</button>
+          </div>
           <p id="weight-total" class="weight-total" role="status"></p>
 
           <!-- Settings most courses never change, closed so the breakdown and result come first (2026-11-19). The
