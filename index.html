@@ -16,8 +16,8 @@
         // Storage or matchMedia blocked: src/theme.ts still sets the mode a moment later.
       }
     </script>
-    <script type="module" crossorigin src="/grade-goal/assets/index-ZFcWp5Rg.js"></script>
-    <link rel="stylesheet" crossorigin href="/grade-goal/assets/index-Cl0VWdmj.css">
+    <script type="module" crossorigin src="/grade-goal/assets/index-Bjzoj8PT.js"></script>
+    <link rel="stylesheet" crossorigin href="/grade-goal/assets/index-CSdOLPyZ.css">
   </head>
   <body>
     <header class="app-header">
@@ -420,6 +420,22 @@
         </form>
         <p id="semester-error" class="form-error" role="alert"></p>
         <p id="history-summary" class="history-summary"></p>
+      </section>
+
+      <section class="card graduation" aria-labelledby="graduation-heading">
+        <h2 id="graduation-heading">Graduation goal</h2>
+        <p class="hint">The overall GPA you want to graduate with, and the average it takes on the credit hours left after this semester.</p>
+        <div class="graduation-fields">
+          <label class="target-picker">
+            <span>Graduate with</span>
+            <input id="graduation-gpa" type="number" inputmode="decimal" min="0" max="4" step="0.01" placeholder="e.g. 3.7" aria-label="Graduation GPA goal" />
+          </label>
+          <label class="target-picker">
+            <span>Credit hours to graduate</span>
+            <input id="graduation-credits" type="number" inputmode="numeric" min="1" max="300" step="1" aria-label="Credit hours to graduate" />
+          </label>
+        </div>
+        <div id="graduation-status" class="graduation-status" role="status" aria-live="polite"></div>
       </section>
 
       <section class="card" aria-labelledby="taken-heading">
